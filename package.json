@@ -1,0 +1,25 @@
+{
+  "name": "testing-javascript",
+  "version": "1.0.0",
+  "description": "TDD with Jest",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "watch": "jest --watch *.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anwangari/Testing-JavaScript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/anwangari/Testing-JavaScript/issues"
+  },
+  "homepage": "https://github.com/anwangari/Testing-JavaScript#readme",
+  "devDependencies": {
+    "jest": "^30.1.3"
+  }
+}
